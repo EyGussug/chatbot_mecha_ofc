@@ -1,0 +1,366 @@
+version: "3.1"
+
+stories:
+#########################################################################################################################
+################ Historias maluquinhas auauauau eu quero me matar é serio ###############################################
+#########################################################################################################################
+- story: Story 01
+  steps:
+  - intent: question 12
+  - action: utter_q12
+  - intent: question 3
+  - action: utter_q3
+  - intent: question 40
+  - action: utter_q40
+
+- story: Story 02
+  steps:
+  - intent: question 5
+  - action: utter_q5
+  - intent: question 14
+  - action: utter_q14
+  - intent: question 2
+  - action: utter_q2
+
+- story: Story 03
+  steps:
+  - intent: question 33
+  - action: utter_q33
+  - intent: question 34
+  - action: utter_q34
+  - intent: question 20
+  - action: utter_q20
+
+- story: Story 04
+  steps:
+  - intent: question 9
+  - action: utter_q9
+  - intent: question 10
+  - action: utter_q10
+  - intent: question 11
+  - action: utter_q11
+
+- story: Story 05
+  steps:
+  - intent: question 7
+  - action: utter_q7
+  - intent: question 8
+  - action: utter_q8
+  - intent: question 6
+  - action: utter_q6
+
+- story: Story 06
+  steps:
+  - intent: question 15
+  - action: utter_q15
+  - intent: question 18
+  - action: utter_q18
+  - intent: question 16
+  - action: utter_q16
+
+- story: Story 07
+  steps:
+  - intent: question 21
+  - action: utter_q21
+  - intent: question 22
+  - action: utter_q22
+  - intent: question 23
+  - action: utter_q23
+
+- story: Story 08
+  steps:
+  - intent: question 24
+  - action: utter_q24
+  - intent: question 25
+  - action: utter_q25
+  - intent: question 26
+  - action: utter_q26
+
+- story: Story 09
+  steps:
+  - intent: question 27
+  - action: utter_q27
+  - intent: question 28
+  - action: utter_q28
+  - intent: question 29
+  - action: utter_q29
+
+- story: Story 10
+  steps:
+  - intent: question 30
+  - action: utter_q30
+  - intent: question 31
+  - action: utter_q31
+  - intent: question 32
+  - action: utter_q32
+
+- story: Story 11
+  steps:
+  - intent: question 4
+  - action: utter_q4
+  - intent: question 1
+  - action: utter_q1
+  - intent: question 13
+  - action: utter_q13
+
+- story: Story 12
+  steps:
+  - intent: question 19
+  - action: utter_q19
+  - intent: question 33
+  - action: utter_q33
+  - intent: question 34
+  - action: utter_q34
+
+- story: Story 13
+  steps:
+  - intent: question 35
+  - action: utter_q35
+  - intent: question 38
+  - action: utter_q38
+  - intent: question 41
+  - action: utter_q41
+
+- story: Story 14
+  steps:
+  - intent: question 39
+  - action: utter_q39
+  - intent: question 42
+  - action: utter_q42
+  - intent: question 45
+  - action: utter_q45
+
+- story: Story 15
+  steps:
+  - intent: question 46
+  - action: utter_q46
+  - intent: question 47
+  - action: utter_q47
+  - intent: question 49
+  - action: utter_q49
+
+- story: Story 16
+  steps:
+  - intent: question 48
+  - action: utter_q48
+  - intent: question 53
+  - action: utter_q53
+  - intent: question 54
+  - action: utter_q54
+
+- story: Story 17
+  steps:
+  - intent: question 52
+  - action: utter_q52
+  - intent: question 51
+  - action: utter_q51
+  - intent: question 55
+  - action: utter_q55
+
+- story: Story 18
+  steps:
+  - intent: question 37
+  - action: utter_q37
+  - intent: question 36
+  - action: utter_q36
+  - intent: question 40
+  - action: utter_q40
+
+- story: Story 19
+  steps:
+  - intent: question 43
+  - action: utter_q43
+  - intent: question 44
+  - action: utter_q44
+  - intent: question 52
+  - action: utter_q52
+
+- story: Story 20
+  steps:
+  - intent: question 50
+  - action: utter_q50
+  - intent: question 46
+  - action: utter_q46
+  - intent: question 54
+  - action: utter_q54
+
+- story: Story 21
+  steps:
+  - intent: question 17
+  - action: utter_q17
+  - intent: question 18
+  - action: utter_q18
+  - intent: question 15
+  - action: utter_q15
+
+- story: Story 22
+  steps:
+  - intent: question 3
+  - action: utter_q3
+  - intent: question 5
+  - action: utter_q5
+  - intent: question 4
+  - action: utter_q4
+
+- story: Story 23
+  steps:
+  - intent: question 6
+  - action: utter_q6
+  - intent: question 7
+  - action: utter_q7
+  - intent: question 8
+  - action: utter_q8
+
+- story: Story 24
+  steps:
+  - intent: question 9
+  - action: utter_q9
+  - intent: question 12
+  - action: utter_q12
+  - intent: question 14
+  - action: utter_q14
+
+- story: Story 25
+  steps:
+  - intent: question 10
+  - action: utter_q10
+  - intent: question 11
+  - action: utter_q11
+  - intent: question 13
+  - action: utter_q13
+
+- story: Story 26
+  steps:
+  - intent: question 16
+  - action: utter_q16
+  - intent: question 17
+  - action: utter_q17
+  - intent: question 18
+  - action: utter_q18
+
+- story: Story 27
+  steps:
+  - intent: question 19
+  - action: utter_q19
+  - intent: question 20
+  - action: utter_q20
+  - intent: question 21
+  - action: utter_q21
+
+- story: Story 28
+  steps:
+  - intent: question 22
+  - action: utter_q22
+  - intent: question 23
+  - action: utter_q23
+  - intent: question 24
+  - action: utter_q24
+
+- story: Story 29
+  steps:
+  - intent: question 25
+  - action: utter_q25
+  - intent: question 26
+  - action: utter_q26
+  - intent: question 27
+  - action: utter_q27
+
+- story: Story 30
+  steps:
+  - intent: question 28
+  - action: utter_q28
+  - intent: question 29
+  - action: utter_q29
+  - intent: question 30
+  - action: utter_q30
+
+- story: Story 31
+  steps:
+  - intent: question 31
+  - action: utter_q31
+  - intent: question 32
+  - action: utter_q32
+  - intent: question 33
+  - action: utter_q33
+
+- story: Story 32
+  steps:
+  - intent: question 34
+  - action: utter_q34
+  - intent: question 1
+  - action: utter_q1
+  - intent: question 2
+  - action: utter_q2
+
+- story: Story 33
+  steps:
+  - intent: question 35
+  - action: utter_q35
+  - intent: question 39
+  - action: utter_q39
+  - intent: question 50
+  - action: utter_q50
+
+- story: Story 34
+  steps:
+  - intent: question 37
+  - action: utter_q37
+  - intent: question 41
+  - action: utter_q41
+  - intent: question 43
+  - action: utter_q43
+
+- story: Story 35
+  steps:
+  - intent: question 38
+  - action: utter_q38
+  - intent: question 44
+  - action: utter_q44
+  - intent: question 52
+  - action: utter_q52
+
+- story: Story 36
+  steps:
+  - intent: question 45
+  - action: utter_q45
+  - intent: question 47
+  - action: utter_q47
+  - intent: question 49
+  - action: utter_q49
+
+- story: Story 37
+  steps:
+  - intent: question 46
+  - action: utter_q46
+  - intent: question 48
+  - action: utter_q48
+  - intent: question 55
+  - action: utter_q55
+
+- story: Story 38
+  steps:
+  - intent: question 36
+  - action: utter_q36
+  - intent: question 40
+  - action: utter_q40
+  - intent: question 42
+  - action: utter_q42
+
+- story: Story 39
+  steps:
+  - intent: question 53
+  - action: utter_q53
+  - intent: question 54
+  - action: utter_q54
+  - intent: question 51
+  - action: utter_q51
+
+- story: Story 40
+  steps:
+  - intent: question 52
+  - action: utter_q52
+  - intent: question 35
+  - action: utter_q35
+  - intent: question 45
+  - action: utter_q45
+

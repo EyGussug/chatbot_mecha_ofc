@@ -1,0 +1,20 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==1.23.5
+faiss-cpu==1.7.4
+torch==2.3.1
+transformers==4.43.4
+tokenizers==0.19.1
+sentence-transformers==2.6.1
+sentencepiece
+# adicione aqui libs do seu fallback/LLM, se usar:
+# openai==1.*
+# ollama==0.3.*
+# llama-cpp-python==0.2.*
+numpy==1.23.5
+faiss-cpu==1.7.4
+torch==2.3.1
+transformers==4.43.4
+tokenizers==0.19.1
+sentence-transformers==2.6.1
+requests>=2.31,<3
+

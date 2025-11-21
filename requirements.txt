@@ -1,0 +1,10 @@
+rasa==3.6.21
+rasa-sdk==3.6.2
+tensorflow==2.12.0
+python-dotenv==1.1.1
+httpx==0.28.1
+SQLAlchemy==1.4.54   # silencia os avisos de SQLAlchemy 2.x
+rasa==3.6.21
+rasa-sdk==3.6.2
+python-dotenv==1.1.1
+

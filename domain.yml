@@ -1,0 +1,184 @@
+version: "3.1"
+
+intents:
+  - question 1
+  - question 2
+  - question 3
+  - question 4
+  - question 5
+  - question 6
+  - question 7
+  - question 8
+  - question 9
+  - question 10
+  - question 11
+  - question 12
+  - question 13
+  - question 14
+  - question 15
+  - question 16
+  - question 17
+  - question 18
+  - question 19
+  - question 20
+  - question 21
+  - question 22
+  - question 23
+  - question 24
+  - question 25
+  - question 26
+  - question 27
+  - question 28
+  - question 29
+  - question 30
+  - question 31
+  - question 32
+  - question 33
+  - question 34
+  - question 35
+  - question 36
+  - question 37
+  - question 38
+  - question 39
+  - question 40
+  - question 41
+  - question 42
+  - question 43
+  - question 44
+  - question 45
+  - question 46
+  - question 47
+  - question 48
+  - question 49
+  - question 50
+  - question 51
+  - question 52
+  - question 53
+  - question 54
+  - question 55
+  - all tasks stop
+
+actions:
+  - action_list_criteria
+  - action_custom_fallback
+  - action_stop_all
+
+responses:
+ ###########################################################################################
+ ######################### Utter questões ##################################################
+ ###########################################################################################
+  utter_q1:
+    - text: "Vitoria has a population of approximately 370,000 inhabitants"
+  utter_q2:
+    - text: "Camburi Beach, Castanheiras Beach, and Curva da Jurema are some popular beaches"
+  utter_q3:
+    - text: "Besides its urban vibe, Vitoria also boasts bays, islands, mangroves, and beautiful beaches"
+  utter_q4:
+    - text: "Vitoria is surrounded by Vitoria Bay, islands, channels, and mangrove areas"
+  utter_q5:
+    - text: "Tourism is made special by the mix of urban amenities with bays, islands, mangroves, and sandy beaches"
+  utter_q6:
+    - text: "Vitoria is in southeastern Brazil, on an island in Vitoria Bay, in the state of Espírito Santo"
+  utter_q7:
+    - text: "Vitoria is located in the state of Espírito Santo"
+  utter_q8:
+    - text: "The capital of Espírito Santo is Vitoria"
+  utter_q9:
+    - text: "The metro region includes Cariacica, Fundão, Guarapari, Serra, Vila Velha, and Viana"
+  utter_q10:
+    - text: "Geographic boundaries: Serra (north), Vila Velha (south), Atlantic Ocean (east), and Cariacica (west)"
+  utter_q11:
+    - text: "To the south, Vitoria borders Vila Velha"
+  utter_q12:
+    - text: "To the north, Vitoria borders Serra"
+  utter_q13:
+    - text: "To the east, Vitoria faces the Atlantic Ocean"
+  utter_q14:
+    - text: "To the west, Vitoria borders Cariacica"
+  utter_q15:
+    - text: "Summer weather is warm and humid, typically around 23 up to 30 °C"
+  utter_q16:
+    - text: "Winter weather is mild, typically around 20 up to 26 °C"
+  utter_q17:
+    - text: "November is typically the rainiest month in Vitoria"
+  utter_q18:
+    - text: "Visit in the drier months (June until August) to avoid rainy days"
+  utter_q19:
+    - text: "Traditional clay-pot craftsmanship (paneleiras) is especially important to Vitoria"
+  utter_q20:
+    - text: "Flagship products include the Goiabeiras clay cooking pots and related ceramics"
+  utter_q21:
+    - text: "The panel makers' (paneleiras) festival is held annually in Goiabeiras; dates vary by year"
+  utter_q22:
+    - text: "The festival features live demonstrations, workshops, exhibitions, sales, music, and local food"
+  utter_q23:
+    - text: "Visitors can go to the Paneleiras de Goiabeiras Association warehouse and nearby venues"
+  utter_q24:
+    - text: "Local craftswomen (paneleiras) who make the traditional clay pots are affiliated with the association"
+  utter_q25:
+    - text: "The artisans work at the Paneleiras de Goiabeiras Association warehouse in the Goiabeiras neighborhood"
+  utter_q26:
+    - text: "The warehouse includes workstations, clay storage, kilns, curing areas, and a sales/exhibition area"
+  utter_q27:
+    - text: "Makers source their clay from the Mulembá Valley"
+  utter_q28:
+    - text: "The Mulembá Valley is located in Vitoria, in the Goiabeiras area"
+  utter_q29:
+    - text: "Rhizophora mangle (red mangrove) is collected from local mangrove areas"
+  utter_q30:
+    - text: "Rhizophora mangle is also known as the red mangrove"
+  utter_q31:
+    - text: "They boil the bark to extract a waterproof tannin dye"
+  utter_q32:
+    - text: "The waterproof tannin dye is used to seal and cure the clay pots"
+  utter_q33:
+    - text: "Typical dishes include moqueca capixaba and torta capixaba served piping hot"
+  utter_q34:
+    - text: "Moqueca and torta capixaba are traditionally served in the Goiabeiras clay pots"
+  utter_q35:
+    - text: "Service robots assist people by performing useful tasks for human benefit or for equipment"
+  utter_q36:
+    - text: "A popular type is the robotic lawn mower"
+  utter_q37:
+    - text: "The Roomba robotic vacuum cleaner is one of the most popular domestic service robots"
+  utter_q38:
+    - text: "They help by cleaning, transporting items, guiding users, monitoring environments, and assisting care"
+  utter_q39:
+    - text: "The first industrial robot was called Unimate"
+  utter_q40:
+    - text: "Typical tasks include cleaning, mowing, delivery, surveillance, guidance, and basic assistance"
+  utter_q41:
+    - text: "They help people at home, in hospitals, hotels, offices, and public spaces"
+  utter_q42:
+    - text: "Joseph F. Engelberger was an American engineer known as the father of industrial robotics"
+  utter_q43:
+    - text: "They can support older adults, people with disabilities, patients, and general consumers"
+  utter_q44:
+    - text: "They operate with sensors, perception and control software, and actuators—often semi- or fully autonomous"
+  utter_q45:
+    - text: "Joseph F. Engelberger is widely known as the “father of the robot arm”"
+  utter_q46:
+    - text: "Service robots are robots that perform useful tasks for humans or equipment outside industrial automation"
+  utter_q47:
+    - text: "Common requirements: defined DOF, reach and payload, repeatability, speed, safety and reliability"
+  utter_q48:
+    - text: "The International Federation of Robotics (IFR) formalized the definition, aligned with ISO 8373"
+  utter_q49:
+    - text: "Robot arms must follow safety standards and regulations (e.g., ISO 10218 for industrial robots)"
+  utter_q50:
+    - text: "A standard definition: a robot that performs useful tasks for humans or equipment, excluding industrial automation"
+  utter_q51:
+    - text: "Degree of autonomy is how independently a robot can perceive, decide, and act without human control"
+  utter_q52:
+    - text: "Degrees of autonomy are commonly classified as teleoperated, semi-autonomous, and fully autonomous"
+  utter_q53:
+    - text: "The IFR proposed a taxonomy separating personal/domestic from professional service robots"
+  utter_q54:
+    - text: "The IFR is the International Federation of Robotics, a global industry association for robotics"
+  utter_q55:
+    - text: "Service robots can be categorized by domain (personal/professional), environment, mobility, and autonomy level"
+
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

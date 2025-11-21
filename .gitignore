@@ -1,0 +1,41 @@
+# === Python básico ===
+__pycache__/
+*.py[cod]
+*.log
+
+# === Virtualenvs ===
+.venv/
+.venv_OLD_2025-10-07_1726/
+env/
+venv/
+
+# === Rasa ===
+.rasa/
+models/
+results/
+
+# === Logs ===
+logs/
+
+# === Arquivos de ML pesados genéricos ===
+*.gguf
+*.bin
+*.pt
+*.onnx
+*.safetensors
+
+# === IDE ===
+.vscode/
+.idea/
+*.code-workspace
+
+# === Sistema ===
+.DS_Store
+Thumbs.db
+
+# === Segredos / configs locais ===
+.env
+*.key
+*.pem
+*.crt
+*.cer

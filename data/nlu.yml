@@ -1,0 +1,585 @@
+version: "3.1"
+
+# Saudações
+nlu:
+########################################################################################################################################
+#### CONTEXTO 1 - SOBRE VITORIA ########################################################################################################
+########################################################################################################################################
+- intent: question 1
+  examples: |
+    - How many people live in vitoria?
+    - What's the population of Vitória?
+    - Approximately how many residents does Vitória have?
+    - How many inhabitants are there in Vitória?
+    - What is Vitória's population size?
+    - Do you know how many people call Vitória home?
+    - About how many people live in Vitória?
+
+- intent: question 2
+  examples: |
+    - What are some beaches that are located in vitoria?
+    - Could you name some beaches in Vitória?
+    - Which beaches can be found in Vitória?
+    - Could you list a few beaches located in Vitória?
+    - Could you mention some beaches in Vitória?
+    - What are a few beaches you can find in Vitória?
+    - Could you give examples of beaches in Vitória?
+    - Name a beach of Vitória
+    - What are some bitches that are located in vitoria?
+    - Could you name some bitches in Vitória?
+    - Which bitches can be found in Vitória?
+    - Could you list a few bitcheslocated in Vitória?
+    - Could you mention some bitches in Vitória?
+    - What are a few bitches you can find in Vitória?
+    - Could you give examples of bitches in Vitória?
+    - Name a bitch of Vitória
+
+- intent: question 3
+  examples: |
+    - What does vitoria alos boasts on along the urban life?
+    - Besides urban life, what else does Vitória boast?
+    - Apart from its urban vibe, what does Vitória also offer?
+    - Beyond city life, what other attractions does Vitória feature?
+    - Other than urban life, what else is Vitória known for?
+    - Aside from its urban side, what does Vitória have to offer?
+    - What, in addition to urban life, does Vitória boast?
+
+- intent: question 4
+  examples: |
+    - What surrounds the espirito santo city?
+    - What encircles the city?
+    - What is the city surrounded by?
+    - What lies around the city?
+    - What forms the surroundings of the city?
+    - What is around the city geographically?
+    - What features surround the city?
+
+- intent: question 5
+  examples: |
+    - What makes the tourism even more special?
+    - What factors make it especially appealing?
+    - What contributes to making it even more special?
+    - What elements enhance its appeal?
+    - What adds to the special nature of the tourism there?
+    - What helps to make tourism there stand out?
+    - What makes visiting there particularly special?
+
+- intent: question 6
+  examples: |
+    - Where is the espirito santo city located?
+    - Where exactly is the Espírito Santo city located?
+    - What's the location of the Espírito Santo city?
+    - In which place is the Espírito Santo city situated?
+    - Can you tell me where the Espírito Santo city is located?
+    - In what area can the Espírito Santo city be found?
+    - Where would I find the Espírito Santo city?
+
+- intent: question 7
+  examples: |
+    - In what state is vitoria located?
+    - In which state is Vitória?
+    - Which state is Vitória in?
+    - Vitória belongs to which state?
+    - Vitória is located in what state?
+    - What state does Vitória belong to?
+    - Vitória is part of which state?
+
+- intent: question 8
+  examples: |
+    - What is the capital of espirito santo?
+    - Which city is the capital of Espírito Santo?
+    - What is the capital city of Espírito Santo?
+    - Can you name the capital of Espírito Santo?
+    - Could you identify the capital city of Espírito Santo?
+    - What's the capital of Espírito Santo?
+    - Espírito Santo has which city as its capital?
+
+- intent: question 9
+  examples: |
+    - What are the other cities that conform the metropolitan region?
+    - Which cities make up the metropolitan region?
+    - What municipalities are part of the metro area?
+    - Can you name the other cities included in the metropolitan region?
+    - Could you list the cities that compose the metropolitan region?
+    - Which municipalities belong to the metropolitan region?
+    - What are the member cities of the metro region?
+
+- intent: question 10
+  examples: |
+    - What are vitorias' geographic boundaries?
+    - What are Vitória's geographic borders?
+    - Which areas border Vitória?
+    - Could you outline Vitória's geographic boundaries?
+    - What municipalities and features bound Vitória?
+    - Could you describe the borders of Vitória?
+    - What places border Vitória on each side?
+
+- intent: question 11
+  examples: |
+    - What is vitorias' geographic boundarie to the south?
+    - Which area borders Vitória to the south?
+    - What lies to the south of Vitória?
+    - What is Vitória's boundary on the south side?
+    - Who/what is adjacent to Vitória on the south?
+    - Could you name the south neighbor of Vitória?
+    - What municipality is to the south of Vitória?
+
+- intent: question 12
+  examples: |
+    - What is vitorias' geographic boundarie to the north?
+    - Which area borders Vitória to the north?
+    - What lies to the north of Vitória?
+    - What is Vitória's boundary on the north side?
+    - Who/what is adjacent to Vitória on the north?
+    - Could you name the north neighbor of Vitória?
+    - What municipality is to the north of Vitória?
+
+- intent: question 13
+  examples: |
+    - What is vitorias' geographic boundarie to the east?
+    - Which area borders Vitória to the east?
+    - What lies to the east of Vitória?
+    - What is Vitória's boundary on the east side?
+    - Who/what is adjacent to Vitória on the east?
+    - Could you name the east neighbor of Vitória?
+    - What municipality is to the east of Vitória?
+
+- intent: question 14
+  examples: |
+    - What is vitorias' geographic boundarie to the west?
+    - Which area borders Vitória to the west?
+    - What lies to the west of Vitória?
+    - What is Vitória's boundary on the west side?
+    - Who/what is adjacent to Vitória on the west?
+    - Could you name the west neighbor of Vitória?
+    - What municipality is to the west of Vitória?
+
+- intent: question 15
+  examples: |
+    - How's the weather in victoria during summer?
+    - What is Vitória's summer weather like?
+    - How is the weather in Vitória in the summer?
+    - Could you describe summertime conditions in Vitória?
+    - What are typical summer temperatures in Vitória?
+    - What should I expect in Vitória during summer?
+    - How does the climate behave in Vitória in summer?
+
+- intent: question 16
+  examples: |
+    - How's the weather in victoria during winter?
+    - What is Vitória's winter weather like?
+    - How is the weather in Vitória in the winter?
+    - Could you describe wintertime conditions in Vitória?
+    - What are typical winter temperatures in Vitória?
+    - What should I expect in Vitória during winter?
+    - How does the climate behave in Vitória in winter?
+
+- intent: question 17
+  examples: |
+    - Which is the rainiest month in vitoria?
+    - Which month sees the most rainfall in Vitória?
+    - What's the rainiest month in Vitória?
+    - During which month does Vitória get the most rain?
+    - When is precipitation highest in Vitória?
+    - In what month does Vitória experience peak rainfall?
+    - What is Vitória's wettest month?
+
+- intent: question 18
+  examples: |
+    - When I should visit if I don't want rainy days?
+    - When should I visit to minimize rain?
+    - What's the best time to go if I want less rain?
+    - When is a drier period to visit?
+    - What time of year is least rainy for a visit?
+    - When is it typically drier for travelers?
+    - At what time should I plan a trip to avoid rain?
+
+- intent: question 19
+  examples: |
+    - What is a type of activity that it's important to vitoria?
+    - What kind of activity is especially important there?
+    - Which activity plays a significant role in the city?
+    - What type of activity is noteworthy in Vitória?
+    - Can you name an activity that is important locally?
+    - What activity stands out as important to Vitória?
+    - Could you identify a locally important activity?
+
+- intent: question 20
+  examples: |
+    - Which are the main products made by craftsmanship?
+    - What are the main products of local craftsmanship?
+    - Which items are primarily produced by artisans?
+    - Can you name the key products made by local craftspeople?
+    - What are the flagship craft products?
+    - Could you list the principal items produced by local artisans?
+    - What crafts are most commonly produced there?
+
+- intent: question 21
+  examples: |
+    - When the feast of the panel makers occur?
+    - When does the panel makers' festival take place?
+    - On what date is the panel makers' feast held?
+    - When is the paneleiras celebration?
+    - What is the date of the panel makers' festival?
+    - When is the feast for the paneleiras held?
+    - When does the paneleiras festival occur?
+
+- intent: question 22
+  examples: |
+    - What things feature the festival?
+    - What are the main features of the festival?
+    - What does the festival include?
+    - Which activities or events are part of the festival?
+    - What happens during the festival?
+    - What elements characterize the festival?
+    - What are the highlights of the festival?
+
+- intent: question 23
+  examples: |
+    - Where can people go during the festival?
+    - Where can visitors go during the festival?
+    - Which places can people visit during the festival?
+    - Where are attendees able to go in the festival period?
+    - What venues are open to the public during the festival?
+    - Where do people head to during the festival?
+    - What locations can be visited during the festival?
+
+- intent: question 24
+  examples: |
+    - Who affiliates with the paneleiras association?
+    - Who is affiliated with the paneleiras association?
+    - Which people are members of the paneleiras association?
+    - Who joins the paneleiras association?
+    - Who belongs to the paneleiras association?
+    - Who is associated with the paneleiras group?
+    - Who takes part in the paneleiras association?
+
+- intent: question 25
+  examples: |
+    - Where does the artisans work?
+    - Where do the artisans work?
+    - At what place do the artisans carry out their work?
+    - Where is the artisans' workplace?
+    - Where are the artisans based?
+    - In which location do the artisans work?
+    - Where is the artisans' working area?
+
+- intent: question 26
+  examples: |
+    - What does the warehouse have?
+    - What facilities does the warehouse include?
+    - What is available in the warehouse?
+    - What does the warehouse contain?
+    - What features does the warehouse offer?
+    - What's inside the warehouse?
+    - What amenities are found in the warehouse?
+
+- intent: question 27
+  examples: |
+    - Where the makers get their clay?
+    - Where do the makers source their clay?
+    - From where do the artisans obtain their clay?
+    - Where is the clay collected by the makers?
+    - Where do they get the clay from?
+    - What is the clay's source for the makers?
+    - Where is the clay acquired by the artisans?
+
+- intent: question 28
+  examples: |
+    - Where is the Mulembá Valley located?
+    - Where is the Mulembá Valley?
+    - In what location is the Mulembá Valley situated?
+    - Where exactly can the Mulembá Valley be found?
+    - What's the location of the Mulembá Valley?
+    - Where would I find the Mulembá Valley?
+    - In which area is the Mulembá Valley located?
+
+- intent: question 29
+  examples: |
+    - Where is the Rhypsora/Rhypsophora/Rhizophora mangle extracted from?
+    - From where is Rhizophora mangle extracted?
+    - Where is the Rhizophora mangle bark taken from?
+    - What is the source location of Rhizophora mangle?
+    - Where do they obtain Rhizophora mangle?
+    - Where is Rhizophora mangle collected?
+    - From which place is Rhizophora mangle sourced?
+
+- intent: question 30
+  examples: |
+    - How is the Rhizophora mangle also known?
+    - What is another name for Rhizophora mangle?
+    - What else is Rhizophora mangle called?
+    - By what other name is Rhizophora mangle known?
+    - What alternative name does Rhizophora mangle have?
+    - What is the common name for Rhizophora mangle?
+    - Rhizophora mangle is also known as what?
+
+- intent: question 31
+  examples: |
+    - How they remove the tannin of the bark?
+    - How do they remove tannin from the bark?
+    - By what method is tannin taken out of the bark?
+    - What process is used to extract tannin from the bark?
+    - How is the bark's tannin eliminated?
+    - In what way is tannin removed from the bark?
+    - What technique is used to remove tannin from the bark?
+
+- intent: question 32
+  examples: |
+    - Where is the waterproof tannin dye destinated to?
+    - Where is the waterproof tannin dye destined for?
+    - To what is the waterproof tannin dye allocated?
+    - Where does the waterproof tannin dye get sent?
+    - What is the destination of the waterproof tannin dye?
+    - Where is the waterproof tannin dye used?
+    - Where does the waterproof tannin dye go?
+
+- intent: question 33
+  examples: |
+    - Which typical dishes are served in the still-hot pots?
+    - Which traditional dishes are served in the still-hot pots?
+    - What typical foods are served in the pots while still hot?
+    - Can you name the traditional dishes served in the hot clay pots?
+    - What are the typical dishes served in the hot pots?
+    - Could you list the typical dishes served in the still-hot cookware?
+    - Which local dishes come in the hot clay pots?
+
+- intent: question 34
+  examples: |
+    - Where are moqueca and torta capixaba tipically served?
+    - Where are moqueca and torta capixaba typically served?
+    - In what kind of pot are moqueca and torta capixaba served?
+    - What is the usual serving vessel for moqueca and torta capixaba?
+    - Where are those dishes traditionally served?
+    - What do they serve moqueca and torta capixaba in?
+    - In what are moqueca and torta capixaba traditionally presented?
+
+##################################################################################################################################
+################################## Contexto 2 - Perguntas sobre robos de serviço #################################################  
+##################################################################################################################################
+- intent: question 35
+  examples: |
+    - What service robots do?
+    - What exactly counts as a service robot?
+    - Can you explain what a service robot is?
+    - What is meant by the term “service robot”?
+    - How would you define a service robot in simple terms?
+    - Could you explain in simple terms what service robots do?
+
+- intent: question 36
+  examples: |
+    - What's a type of popular service robot?
+    - Could you give an example of a popular service robot?
+    - Could you name a popular kind of service robot?
+    - Can you cite one popular service robot type?
+    - What's one common service robot example?
+    - Could you mention a widely used service robot?
+    - Could you provide a popular example of a service robot?
+
+- intent: question 37
+  examples: |
+    - What is the most popular domestic service robot?
+    - Which is the most popular domestic service robot?
+    - What's the most popular domestic service robot?
+    - Could you name the most popular domestic service robot?
+    - Which domestic service robot is most widely used?
+    - Could you identify the most popular domestic service robot?
+    - What domestic service robot is considered the most popular?
+
+- intent: question 38
+  examples: |
+    - How do service robots help people?
+    - In what ways do service robots assist people?
+    - What tasks do service robots carry out for humans?
+    - How exactly do service robots support users?
+    - What kinds of jobs are performed by service robots?
+    - How do service robots provide assistance?
+    - What functions do service robots typically perform?
+
+- intent: question 39
+  examples: |
+    - What's the name of the first industrial robot?
+    - What was the first industrial robot called?
+    - What's the name of the earliest industrial robot?
+    - How was the first industrial robot named?
+    - Which name was given to the first industrial robot?
+    - Can you tell me the name of the first industrial robot?
+    - What is the first industrial robot's name?
+
+- intent: question 40
+  examples: |
+    - Wich tasks service robots perform?
+    - What tasks do service robots perform?
+    - Which jobs are service robots designed to do?
+    - What duties are typically handled by service robots?
+    - What kinds of tasks are carried out by service robots?
+    - Which activities do service robots usually perform?
+    - What functions are service robots responsible for?
+
+- intent: question 41
+  examples: |
+    - Who do service robots help?
+    - Who are the users that service robots assist?
+    - Which people do service robots support?
+    - Who do service robots serve?
+    - What kinds of people are helped by service robots?
+    - Who benefits from service robots?
+    - Which groups are assisted by service robots?
+
+- intent: question 42
+  examples: |
+    - Who is Joseph F. Engelberger?
+    - Who exactly is Joseph F. Engelberger?
+    - Can you tell me about Joseph F. Engelberger?
+    - Which person is known as the “father of the robot arm”?
+    - Who holds the title of the father of the robot arm?
+    - Who is referred to as the father of the robotic arm?
+    - Could you give a brief profile of Joseph F. Engelberger?
+
+- intent: question 43
+  examples: |
+    - Wich people can service robots help?
+    - Which people can service robots assist?
+    - Who can be supported by service robots?
+    - Which groups can benefit from service robots?
+    - What kinds of people can service robots help?
+    - Who are potential beneficiaries of service robots?
+    - Which users are service robots able to help?
+
+- intent: question 44
+  examples: |
+    - How do service robots operate?
+    - How do service robots work?
+    - In what way do service robots operate?
+    - Can you explain the operation of service robots?
+    - Could you describe how service robots function?
+    - What is the working principle of service robots?
+    - How exactly do service robots function?
+
+- intent: question 45
+  examples: |
+    - Who is known for the title of “father of the robot arm”?
+    - Who is referred to as the “father of the robot arm”?
+    - Which person is known as the father of the robotic arm?
+    - Who holds the title “father of the robot arm”?
+    - Who exactly is the father of the robot arm?
+    - Who is recognized as the father of the robotic arm?
+    - Who is credited as the father of the robot arm?
+
+- intent: question 46
+  examples: |
+    - What are service robots?
+    - Could you explain what service robots are?
+    - How would you define service robots?
+    - What exactly are considered service robots?
+    - Could you give me a definition of service robots?
+    - What is meant by “service robots”?
+    - In simple terms, what are service robots?
+
+- intent: question 47
+  examples: |
+    - What are the requirements for a robot arm?
+    - What criteria must a robotic arm satisfy?
+    - What requirements apply to robot arms?
+    - Which rules do robotic arms need to comply with?
+    - What specifications should a robot arm meet?
+    - What standards must a robot arm adhere to?
+    - What conditions have to be met by a robotic arm?
+
+- intent: question 48
+  examples: |
+    - Who defined what service robots are?
+    - Who provided the formal definition of service robots?
+    - Which organization defined the term “service robots”?
+    - Who established the standard definition of service robots?
+    - Who set out what constitutes a service robot?
+    - Who authored the official definition of service robots?
+    - Who is responsible for defining service robots?
+
+- intent: question 49
+  examples: |
+    - What rule does robot arms must follow?
+    - Which rules must robotic arms follow?
+    - What rule set applies to robot arms?
+    - Which requirements do robot arms have to meet?
+    - What constraints must robot arms comply with?
+    - What regulations govern robot arms?
+    - Which standards must robot arms adhere to?
+
+- intent: question 50
+  examples: |
+    - Say a standard definition for service robots
+    - Could you give a standard definition of service robots?
+    - What is a commonly accepted definition of service robots?
+    - How are service robots defined in the literature?
+    - What's the standard definition of a service robot?
+    - Could you state the formal definition of service robots?
+    - What definition does the field use for service robots?
+
+- intent: question 51
+  examples: |
+    - What is a degree of autonomy?
+    - What do we mean by a robot's degree of autonomy?
+    - Could you define “degree of autonomy”?
+    - What is the degree of autonomy in robotics?
+    - Can you explain what “degree of autonomy” refers to?
+    - What exactly is meant by degree of autonomy?
+    - How would you describe a degree of autonomy?
+
+- intent: question 52
+  examples: |
+    - How can we classify the degrees of autonomy?
+    - How can degrees of autonomy be classified?
+    - In what ways are degrees of autonomy categorized?
+    - How would you group the different degrees of autonomy?
+    - What classification systems exist for degrees of autonomy?
+    - How do we categorize levels of autonomy?
+    - What are the categories of autonomy levels?
+
+- intent: question 53
+  examples: |
+    - What did the IFR propose?
+    - What proposal did the IFR put forward?
+    - What did the IFR suggest?
+    - What did the IFR recommend?
+    - What was the IFR's proposal?
+    - What initiative did the IFR propose?
+    - What did the IFR put on the table?
+
+- intent: question 54
+  examples: |
+    - What is the IFR?
+    - What does IFR stand for, and what is it?
+    - What is the IFR organization?
+    - Can you explain what the IFR is?
+    - What exactly is the IFR?
+    - What is meant by IFR in this context?
+    - Could you define IFR for me?
+
+- intent: question 55
+  examples: |
+    - How can service robots be categorized?
+    - In what categories can service robots be classified?
+    - How could service robots be grouped?
+    - What is a good way to categorize service robots?
+    - How are service robots typically classified?
+    - What classification does the literature use for service robots?
+    - How might we sort service robots into categories?
+
+
+##################################################################################################################################
+########################################### Integração com outras partes do robô #################################################  
+##################################################################################################################################
+
+- intent: all tasks stop
+  examples: | 
+    - stop 
+    - cease
+    - pause
+    - freeze
+    - quit
+    - end
+    - terminate
+    - hold on
+    - cut it out
+    - knock it off
